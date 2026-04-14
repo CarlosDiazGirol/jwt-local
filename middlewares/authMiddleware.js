@@ -1,6 +1,6 @@
 const jwt = require('jsonwebtoken')
 
-const accessTokenSecret = "unsecretoalfanumerico"
+const accessTokenSecret = process.env.ACCES_TOKEN_SECRET || "unsecretoalfanumerico"
 
 const authenticateJWT = (req, res, next) => {
   const authHeader = req.headers.authorization
